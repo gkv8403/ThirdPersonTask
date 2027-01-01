@@ -1,0 +1,52 @@
+# Visual Studio / Rider / IDE
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.user
+*.xcworkspace
+*.xcodeproj
+
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Platforms/*/Binaries/
+Platforms/*/Intermediate/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Compiled Object files / Crash reports / Logs
+*.slo
+*.lo
+*.o
+*.obj
+*.gch
+*.pch
+*.so
+*.dylib
+*.dll
+*.mod
+*.smod
+*.lai
+*.la
+*.a
+*.lib
+*.exe
+*.out
+*.app
+*.log
+*.tmp
+*.dmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
